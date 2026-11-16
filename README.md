@@ -8,11 +8,11 @@ I'm currently at the beginning of my programming journey, learning the fundament
 
 ## 📚 What I'm Currently Learning
 
-- 🐍 Python programming
-- 🌐 Git and GitHub
-- 📓 Jupyter Notebooks
-- 📝 Markdown
-- 💻 Software development tools
+-  Python programming
+-  Git and GitHub
+-  Jupyter Notebooks
+-  Markdown
+-  Software development tools
 
 ## 🎯 My Goals
 
