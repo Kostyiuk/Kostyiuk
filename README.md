@@ -2,40 +2,93 @@
 
 ## 👩‍💻 About Me
 
-I'm a Software Engineering student at Leeds Beckett University.
+I'm a Software Engineering student at Leeds Beckett University, United Kingdom.
 
-I'm currently at the beginning of my programming journey, learning the fundamentals of software development and gaining practical experience with programming tools.
+I'm interested in software development, technology and creating practical solutions to real-world problems. I enjoy learning new programming concepts, developing my technical skills and understanding how software applications work.
 
-## 📚 What I'm Currently Learning
-
--  Python programming
--  Git and GitHub
--  Jupyter Notebooks
--  Markdown
--  Software development tools
-
-## 🎯 My Goals
-
-- Develop my programming and problem-solving skills.
-- Learn to write, understand, and debug Python code.
-- Gain practical experience in software development.
-- Build my confidence as a future software engineer.
-- Create my own programming projects.
+I'm currently building my programming portfolio and gaining practical experience through university assignments and projects.
 
 ## 🎓 Education
 
 **Leeds Beckett University**
 
-BSc Software Engineering
+BSc (Hons) Software Engineering | 2026–Present
 
-Currently studying Computer Programming as part of my degree.
+Current areas of study:
+
+- Computer Programming
+- Fundamentals of Computer Science
+- Computing Systems
+- Software Development
+
+## 💻 Programming Skills
+
+I'm currently developing my knowledge of:
+
+- Python programming
+- Variables and data types
+- Conditional statements and loops
+- Functions and modular programming
+- Data structures
+- File handling
+- Error handling and debugging
+- Command-line applications
+- Software testing
+
+## 🛠️ Tools and Technologies
+
+| Programming and Web | Development Tools |
+|---|---|
+| Python | Visual Studio Code |
+| HTML | Git |
+| CSS | GitHub |
+| JSON | Jupyter Notebooks |
+| Flask | Markdown |
+
+## 🚀 My Projects
+
+### LetterBridge UK
+
+LetterBridge UK is a Python-based application designed to help people understand official correspondence in the United Kingdom.
+
+The idea was inspired by my personal experience of moving to the UK and facing difficulties understanding official letters.
+
+The application includes:
+
+- Organisation identification
+- Date and deadline extraction
+- Monetary amount and reference number detection
+- English, Ukrainian and Polish language support
+- Command-line and web interfaces
+- Report generation
+- Automated testing
+
+This project combines several programming concepts introduced during my first semester and demonstrates how software can be used to address everyday problems.
 
 ## 🌱 My Learning Journey
 
-I'm using GitHub to practise version control, document my learning progress, and gradually build a portfolio of programming projects.
+I'm developing my understanding of programming through practical exercises, university lectures, independent study and project development.
 
-I'm looking forward to improving my skills and learning more about software engineering.
+I'm particularly interested in improving my problem-solving skills, writing more readable and maintainable code, and becoming more confident in developing applications independently.
+
+## 🎯 My Goals
+
+- Strengthen my programming and software development skills.
+- Become more confident in solving technical problems independently.
+- Develop practical and meaningful software applications.
+- Gain experience with professional development tools.
+- Explore future internship and placement opportunities.
+- Build a career in software engineering.
+
+## 📚 Learning Resources
+
+- [Python Documentation](https://docs.python.org/3/)
+- [W3Schools](https://www.w3schools.com/python/)
+- [GitHub Documentation](https://docs.github.com/)
+- [Flask Documentation](https://flask.palletsprojects.com/)
+
+My university coursework is supported by lecture materials, practical exercises and additional learning resources. I have also used Claude, to help me identify and resolve programming errors, understand unfamiliar concepts, explore possible solutions. Further details are provided in my portfolio's AI declaration.
 
 ---
 
-✨ Thanks for visiting my profile!
+✨ Thank you for visiting my profile!
