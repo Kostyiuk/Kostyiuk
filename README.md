@@ -87,7 +87,7 @@ I'm particularly interested in improving my problem-solving skills, writing more
 - [GitHub Documentation](https://docs.github.com/)
 - [Flask Documentation](https://flask.palletsprojects.com/)
 
-My university coursework is supported by lecture materials, practical exercises and additional learning resources. I have also used Claude, to help me identify and resolve programming errors, understand unfamiliar concepts, explore possible solutions. Further details are provided in my portfolio's AI declaration.
+My university coursework is supported by lecture materials, practical exercises and additional learning resources. I have also used Claude, an AI assistant, to help me understand programming errors and unfamiliar concepts. In my LetterBridge UK project, AI also helped me plan the project structure, build the bonus website and its design, and write the example letters used for testing. Further details are provided in my portfolio's AI declaration.
 
 ---
 
